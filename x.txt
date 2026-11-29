@@ -1,0 +1,1 @@
+admin@arc.euc.ac.cy:x:1542:1546::/home/ahakijournal/:/usr/local/cpanel/bin/noshell:rw
